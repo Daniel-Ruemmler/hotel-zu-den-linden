@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt & Buchungsanfrage – Hotel Zu den Linden</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/wappen.png" alt="Wappen Hotel Zu den Linden">
+      <span class="brand-name"><strong>Zu den Linden</strong><span>Hotel · Dresden</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false">Menü</button>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="index.html">Startseite</a><a href="geschichte.html">Geschichte</a>
+      <a href="zimmer.html">Zimmer</a><a href="umgebung.html">Umgebung</a>
+      <a href="service.html">Service</a><a class="active" href="kontakt.html">Kontakt</a>
+      <a class="nav-booking" href="https://www.booking.com/" target="_blank" rel="noopener">Online buchen</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Wir sind für Sie da</p>
+      <h1>Kontakt & Buchungsanfrage</h1>
+      <p>Sie planen einen Aufenthalt? Senden Sie uns Ihre unverbindliche Anfrage.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container grid-2">
+      <div>
+        <p class="eyebrow">Hotel Zu den Linden</p>
+        <h2>Wir freuen uns auf Ihre Nachricht.</h2>
+        <div class="gold-line"></div>
+        <p>Hotel Zu den Linden</p>
+        <p>Plattleite 62<br>01324 Dresden-Weißer Hirsch</p>
+        <p><strong>Telefon:</strong><br><a href="tel:+493512682485">+49 351 2682485</a></p>
+        <p><strong>Check-in:</strong> 13:00–19:00 Uhr</p>
+        <p><strong>Check-out:</strong> 07:30–11:00 Uhr</p>
+        <p class="muted">Bitte stimmen Sie abweichende Ankunftszeiten vorab telefonisch mit dem Hotel ab.</p>
+        <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&query=Hotel+Zu+den+Linden+Dresden" target="_blank" rel="noopener">Route auf Google Maps</a>
+      </div>
+
+      <div class="card">
+        <img class="card-image" src="assets/img/hotel/aussenansicht.jpg" alt="Hotel Zu den Linden">
+        <div class="card-content">
+          <h3>Direkt buchen</h3>
+          <p>Wenn Sie direkt eine verfügbare Unterkunft suchen möchten, können Sie auch die Buchungsseite nutzen.</p>
+          <a class="button" href="https://www.booking.com/" target="_blank" rel="noopener">Zu Booking.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream-section">
+    <div class="container">
+      <div class="center">
+        <p class="eyebrow">Unverbindliche Anfrage</p>
+        <h2>Ihr Aufenthalt bei uns</h2>
+        <p class="lead">Teilen Sie uns Ihre Wünsche mit. Wir melden uns anschließend bei Ihnen.</p>
+      </div>
+
+      <form class="form-card" id="booking-request">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="arrival">Anreise *</label>
+            <input type="date" id="arrival" name="Anreise" required>
+          </div>
+
+          <div class="form-field">
+            <label for="departure">Abreise *</label>
+            <input type="date" id="departure" name="Abreise" required>
+          </div>
+
+          <div class="form-field">
+            <label for="adults">Erwachsene *</label>
+            <select id="adults" name="Erwachsene" required>
+              <option value="">Bitte auswählen</option>
+              <option>1</option><option>2</option><option>3</option>
+              <option>4</option><option>5</option><option>6</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="children">Kinder</label>
+            <select id="children" name="Kinder">
+              <option value="0">Keine</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+            </select>
+          </div>
+
+          <div class="form-field full">
+            <label for="room">Gewünschte Zimmerart *</label>
+            <select id="room" name="Zimmerart" required>
+              <option value="">Bitte auswählen</option>
+              <option>Einzelzimmer</option>
+              <option>Doppelzimmer</option>
+              <option>Basic Dreibettzimmer</option>
+              <option>Classic Vierbettzimmer</option>
+              <option>Keine bestimmte Zimmerart</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="name">Vor- und Nachname *</label>
+            <input type="text" id="name" name="Name" autocomplete="name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="email">E-Mail-Adresse *</label>
+            <input type="email" id="email" name="E-Mail" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Telefonnummer</label>
+            <input type="tel" id="phone" name="Telefon" autocomplete="tel">
+          </div>
+
+          <div class="form-field">
+            <label for="pets">Haustiere</label>
+            <select id="pets" name="Haustiere">
+              <option value="Keine">Keine</option>
+              <option value="Ja, bitte um Rückmeldung">Ja, bitte um Rückmeldung</option>
+            </select>
+          </div>
+
+          <div class="form-field full">
+            <label for="message">Weitere Wünsche oder Fragen</label>
+            <textarea id="message" name="Nachricht" placeholder="Haben Sie besondere Wünsche? Gibt es weitere Informationen zu Ihrer Anfrage?"></textarea>
+          </div>
+
+          <div class="form-field full">
+            <label>
+              <input type="checkbox" id="privacy" required>
+              Ich habe die Datenschutzhinweise zur Kenntnis genommen. *
+            </label>
+            <p class="form-note">
+              Ihre Anfrage ist unverbindlich. Eine Buchung kommt erst durch
+              eine ausdrückliche Bestätigung des Hotels zustande.
+              Bitte senden Sie über dieses Formular keine sensiblen Daten.
+            </p>
+          </div>
+
+          <div class="form-field full">
+            <button class="button" type="submit">Buchungsanfrage vorbereiten</button>
+            <p class="form-note" id="form-status" aria-live="polite">
+              Beim Absenden öffnet sich Ihr E-Mail-Programm mit den Angaben.
+              Sie müssen die E-Mail dort noch abschicken.
+            </p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h3>Hotel Zu den Linden</h3><p>Ein Haus mit individuellem Charme in Dresden-Weißer Hirsch.</p><p>Plattleite 62<br>01324 Dresden</p></div>
+      <div><h3>Entdecken</h3><div class="footer-links"><a href="geschichte.html">Geschichte</a><a href="zimmer.html">Zimmer</a><a href="umgebung.html">Umgebung</a><a href="service.html">Service</a></div></div>
+      <div><h3>Kontakt</h3><div class="footer-links"><a href="tel:+493512682485">+49 351 2682485</a><a href="kontakt.html">Kontakt</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© <span data-year></span> Hotel Zu den Linden</span><span>Dresden · Weißer Hirsch</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById("booking-request").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const arrival = document.getElementById("arrival").value;
+  const departure = document.getElementById("departure").value;
+
+  if (departure <= arrival) {
+    alert("Das Abreisedatum muss nach dem Anreisedatum liegen.");
+    return;
+  }
+
+  // HIER DIE ECHTE E-MAIL-ADRESSE DES HOTELS EINTRAGEN
+  const hotelEmail = "HOTEL-EMAIL-HIER-EINTRAGEN";
+
+  if (!hotelEmail.includes("@")) {
+    alert("Bitte hinterlegen Sie zuerst die richtige E-Mail-Adresse des Hotels im HTML-Code.");
+    return;
+  }
+
+  const fields = new FormData(this);
+  const subject = "Unverbindliche Buchungsanfrage – Hotel Zu den Linden";
+
+  const body = [
+    "Guten Tag,",
+    "",
+    "ich möchte gerne folgenden Aufenthalt anfragen:",
+    "",
+    "Anreise: " + fields.get("Anreise"),
+    "Abreise: " + fields.get("Abreise"),
+    "Erwachsene: " + fields.get("Erwachsene"),
+    "Kinder: " + fields.get("Kinder"),
+    "Zimmerart: " + fields.get("Zimmerart"),
+    "",
+    "Name: " + fields.get("Name"),
+    "E-Mail: " + fields.get("E-Mail"),
+    "Telefon: " + (fields.get("Telefon") || "Keine Angabe"),
+    "Haustiere: " + fields.get("Haustiere"),
+    "",
+    "Weitere Wünsche:",
+    fields.get("Nachricht") || "Keine Angaben",
+    "",
+    "Ich freue mich auf Ihre Rückmeldung.",
+    "Viele Grüße",
+    fields.get("Name")
+  ].join("\n");
+
+  window.location.href =
+    "mailto:" + hotelEmail +
+    "?subject=" + encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
